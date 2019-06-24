@@ -1,1 +1,1 @@
-![](https://i110.fastpic.ru/big/2019/0624/93/ffe5027ade5aff9f6893683a634d6293.jpg)
+![](https://i106.fastpic.ru/big/2019/0624/5f/f65fa255e8cbae6c77e79a37fc3faf5f.jpg)
